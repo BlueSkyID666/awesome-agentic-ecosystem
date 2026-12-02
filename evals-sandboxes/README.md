@@ -5,8 +5,8 @@
 [← Back to Main Repository](../README.md) • [⭐ Star Repository](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
 [![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=20&color=blue&style=for-the-badge)](./) 
-[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=64.5k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
-[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-01&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
+[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=60.7k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
+[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-02&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
 ---
 
@@ -20,7 +20,6 @@
 | [**`smolvm`**](https://github.com/smol-machines/smolvm) | An embeddable, portable, branchable virtual machine to safely run Agents locally. | [![Stars](https://img.shields.io/github/stars/smol-machines/smolvm?style=flat&label=⭐)](https://github.com/smol-machines/smolvm) | `Rust` | [Explore ↗](https://github.com/smol-machines/smolvm) |
 | [**`nono`**](https://github.com/nolabs-ai/nono) | agent runtime security - zero trust, zero setup, zero latency agent sandboxing | [![Stars](https://img.shields.io/github/stars/nolabs-ai/nono?style=flat&label=⭐)](https://github.com/nolabs-ai/nono) | `Rust` | [Explore ↗](https://github.com/nolabs-ai/nono) |
 | [**`AgentOps`**](https://github.com/AgentOps-AI/AgentOps) | AI agent observability, replay, and evaluation. Track agent cost, latency, token usage, failure points, and tool execution. | [![Stars](https://img.shields.io/github/stars/AgentOps-AI/AgentOps?style=flat&label=⭐)](https://github.com/AgentOps-AI/AgentOps) | `Python` | [Explore ↗](https://github.com/AgentOps-AI/AgentOps) |
-| [**`mirage`**](https://github.com/strukto-ai/mirage) | The World's First Virtual Terminal for AI Agents | [![Stars](https://img.shields.io/github/stars/strukto-ai/mirage?style=flat&label=⭐)](https://github.com/strukto-ai/mirage) | `TypeScript` | [Explore ↗](https://github.com/strukto-ai/mirage) |
 | [**`waku-agent`**](https://github.com/ShenSeanChen/waku-agent) | Waku Agent is an open-source AI agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable. | [![Stars](https://img.shields.io/github/stars/ShenSeanChen/waku-agent?style=flat&label=⭐)](https://github.com/ShenSeanChen/waku-agent) | `Python` | [Explore ↗](https://github.com/ShenSeanChen/waku-agent) |
 | [**`agentconnect`**](https://github.com/agentconnect-md/agentconnect) | The open-source, multi-agent alternative to Claude Tag.  @ any agent, wherever work happens, they work alongside your team, learning as they go. | [![Stars](https://img.shields.io/github/stars/agentconnect-md/agentconnect?style=flat&label=⭐)](https://github.com/agentconnect-md/agentconnect) | `TypeScript` | [Explore ↗](https://github.com/agentconnect-md/agentconnect) |
 | [**`clawk`**](https://github.com/clawkwork/clawk) | Give coding agents a disposable Linux VM, not your laptop | [![Stars](https://img.shields.io/github/stars/clawkwork/clawk?style=flat&label=⭐)](https://github.com/clawkwork/clawk) | `Go` | [Explore ↗](https://github.com/clawkwork/clawk) |
@@ -34,6 +33,7 @@
 | [**`agent-sandbox`**](https://github.com/agent-sandbox/agent-sandbox) | Agent-Sandbox is an easy-to-use, enterprise-grade sandbox platform for AI Agents — letting them securely run untrusted LLM-generated code, Browser use, Computer use, and deploy websites, among other tasks. | [![Stars](https://img.shields.io/github/stars/agent-sandbox/agent-sandbox?style=flat&label=⭐)](https://github.com/agent-sandbox/agent-sandbox) | `Go` | [Explore ↗](https://github.com/agent-sandbox/agent-sandbox) |
 | [**`sample-autonomous-cloud-coding-agents`**](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents) | Autonomous background coding agents on AWS. Turn tasks into pull requests via isolated runtimes, with built-in orchestration, observability, and governance. | [![Stars](https://img.shields.io/github/stars/aws-samples/sample-autonomous-cloud-coding-agents?style=flat&label=⭐)](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents) | `TypeScript` | [Explore ↗](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents) |
 | [**`agent-sandbox`**](https://github.com/mattolson/agent-sandbox) | Secure local dev environment for collaboration with AI coding agents | [![Stars](https://img.shields.io/github/stars/mattolson/agent-sandbox?style=flat&label=⭐)](https://github.com/mattolson/agent-sandbox) | `Python` | [Explore ↗](https://github.com/mattolson/agent-sandbox) |
+| [**`open-daytona`**](https://github.com/andylizf/open-daytona) | Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK. | [![Stars](https://img.shields.io/github/stars/andylizf/open-daytona?style=flat&label=⭐)](https://github.com/andylizf/open-daytona) | `Python` | [Explore ↗](https://github.com/andylizf/open-daytona) |
 
 ---
 
