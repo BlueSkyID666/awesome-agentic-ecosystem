@@ -4,9 +4,9 @@
 
 [← Back to Main Repository](../README.md) • [⭐ Star Repository](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
-[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=24&color=blue&style=for-the-badge)](./) 
-[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=67.8k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
-[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-26&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
+[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=23&color=blue&style=for-the-badge)](./) 
+[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=63.7k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
+[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-27&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
 ---
 
@@ -20,7 +20,6 @@
 | [**`smolvm`**](https://github.com/smol-machines/smolvm) | An embeddable, portable, branchable virtual machine to safely run Agents locally. | [![Stars](https://img.shields.io/github/stars/smol-machines/smolvm?style=flat&label=⭐)](https://github.com/smol-machines/smolvm) | `Rust` | [Explore ↗](https://github.com/smol-machines/smolvm) |
 | [**`nono`**](https://github.com/nolabs-ai/nono) | agent runtime security - zero trust, zero setup, zero latency agent sandboxing | [![Stars](https://img.shields.io/github/stars/nolabs-ai/nono?style=flat&label=⭐)](https://github.com/nolabs-ai/nono) | `Rust` | [Explore ↗](https://github.com/nolabs-ai/nono) |
 | [**`AgentOps`**](https://github.com/AgentOps-AI/AgentOps) | AI agent observability, replay, and evaluation. Track agent cost, latency, token usage, failure points, and tool execution. | [![Stars](https://img.shields.io/github/stars/AgentOps-AI/AgentOps?style=flat&label=⭐)](https://github.com/AgentOps-AI/AgentOps) | `Python` | [Explore ↗](https://github.com/AgentOps-AI/AgentOps) |
-| [**`mirage`**](https://github.com/strukto-ai/mirage) | A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript. | [![Stars](https://img.shields.io/github/stars/strukto-ai/mirage?style=flat&label=⭐)](https://github.com/strukto-ai/mirage) | `TypeScript` | [Explore ↗](https://github.com/strukto-ai/mirage) |
 | [**`waku-agent`**](https://github.com/ShenSeanChen/waku-agent) | Waku Agent is an open-source AI agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable. | [![Stars](https://img.shields.io/github/stars/ShenSeanChen/waku-agent?style=flat&label=⭐)](https://github.com/ShenSeanChen/waku-agent) | `Python` | [Explore ↗](https://github.com/ShenSeanChen/waku-agent) |
 | [**`agentconnect`**](https://github.com/agentconnect-md/agentconnect) | The open-source, multi-agent alternative to Claude Tag.  @ any agent, wherever work happens, they work alongside your team, learning as they go. | [![Stars](https://img.shields.io/github/stars/agentconnect-md/agentconnect?style=flat&label=⭐)](https://github.com/agentconnect-md/agentconnect) | `TypeScript` | [Explore ↗](https://github.com/agentconnect-md/agentconnect) |
 | [**`appsandbox`**](https://github.com/jamesstringer90/appsandbox) | App Sandbox gives AI agents a local VM for background computer use without taking over your mouse and keyboard. Run ChatGPT Skydive inside a Windows VM when available, or connect Codex and Claude Code via MCP. GPU-accelerated virtual machines for Windows 11 Home and Apple silicon Macs. DirectX 12, Vulkan and DLSS. | [![Stars](https://img.shields.io/github/stars/jamesstringer90/appsandbox?style=flat&label=⭐)](https://github.com/jamesstringer90/appsandbox) | `C` | [Explore ↗](https://github.com/jamesstringer90/appsandbox) |
